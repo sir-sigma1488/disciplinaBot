@@ -15,7 +15,7 @@ jobs:
           username: ${{ secrets.PYTHONANYWHERE_USER }}
           key: ${{ secrets.SSH_PRIVATE_KEY }}
           script: |
-            cd ~/s1r  
+            cd ~  
             git pull origin main
             
             pkill -f zapisnoyBot.py
